@@ -2,7 +2,7 @@
 
 **Tanggal:** 2026-12-15  
 **Penyusun:** [Reyhan] ([60900124096])  
-**Proyek / Repositori:** [Tautan Repositori GitHub]
+**Proyek / Repositori:** [https://github.com/Reyhannn129/tokokampus-rendering-lab.git]
 
 ## 1. Context (Konteks & Permasalahan)
 

@@ -2,7 +2,7 @@
 
 **Tanggal:** 2026-12-15  
 **Penyusun:** [Reyhan] ([60900124096])  
-**Proyek / Repositori:** TokoKampus Rendering Lab — [Tautan Repositori GitHub]
+**Proyek / Repositori:** TokoKampus Rendering Lab — [https://github.com/Reyhannn129/tokokampus-rendering-lab.git]
 
 ## 1. Tabel Perbandingan Strategi Rendering
 
